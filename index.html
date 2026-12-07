@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Rodrigues · Biomedical Engineer</title>
+<meta name="description" content="David Rodrigues, biomedical engineer (FEUP) working on healthcare technology, health data and AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbfaf7; --surface:#ffffff; --text:#1d2327; --muted:#5c6770; --line:#e4e1da;
+    --accent:#0f6e6e; --accent-soft:#e3f1f0; --tag:#f1efe9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121618; --surface:#1a2023; --text:#e7eaec; --muted:#9aa5ad; --line:#2a3236;
+      --accent:#5cc4bf; --accent-soft:#1d3333; --tag:#232a2e; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+  nav b{margin-right:auto;font-weight:600}
+  nav a{color:var(--muted);font-size:14px}
+  header{padding:56px 0 32px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+  header img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid var(--surface);box-shadow:0 2px 10px rgba(0,0,0,.08)}
+  h1{font-family:"Source Serif 4",Georgia,serif;font-size:40px;line-height:1.15;margin:0 0 6px}
+  .role{color:var(--muted);font-size:18px;margin:0 0 14px}
+  .links{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;color:var(--text)}
+  .btn:hover{border-color:var(--accent);text-decoration:none}
+  section{padding:28px 0;border-top:1px solid var(--line)}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .card h3{margin:0 0 4px;font-size:18px}
+  .meta{color:var(--muted);font-size:14px;margin-bottom:10px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .tags span{background:var(--tag);border-radius:6px;padding:2px 8px;font-size:12.5px;color:var(--muted)}
+  .badge{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+  ul{padding-left:20px;margin:8px 0} li{margin:4px 0}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 4px}
+  .stat{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .stat b{display:block;font-size:22px;color:var(--accent)}
+  .stat span{font-size:13px;color:var(--muted)}
+  .timeline .row{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:10px 0}
+  .timeline .row + .row{border-top:1px dashed var(--line)}
+  .timeline .when{color:var(--muted);font-size:14px}
+  .path li{list-style:none;margin:6px 0 6px -20px}
+  .path .done::before{content:"✓ ";color:var(--accent);font-weight:700}
+  .path .now::before{content:"→ ";color:var(--accent);font-weight:700}
+  .path .next::before{content:"○ ";color:var(--muted)}
+  .path .next{color:var(--muted)}
+  footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  @media (max-width:600px){
+    h1{font-size:32px} header{padding-top:36px;gap:20px}
+    .timeline .row{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>David Rodrigues</b>
+  <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#learning">AI learning path</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+  <header>
+    <img src="photo.jpg" alt="Photo of David Rodrigues">
+    <div>
+      <h1>David Rodrigues</h1>
+      <p class="role">Biomedical Engineer · Healthcare technology, health data &amp; AI · Porto, Portugal</p>
+      <div class="links">
+        <a class="btn" href="https://www.linkedin.com/in/david-rodrigues-6860b5296" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/davrodrigues11" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:david.o.rodrigues11@gmail.com">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I'm a Bioengineering (Biomedical Engineering) Master's graduate from FEUP, University of Porto. I like building health technology end to end and then checking, honestly, whether it works: in my thesis I took a connected medication dispenser from interviews with pharmacists to a validated prototype, and in my AI projects I measure where language models get things right and where they fail.</p>
+    <p>I'm now following a self-directed AI engineering path (LLMs, retrieval-augmented generation and agents), building one public project in the biomedical domain per phase. I'm looking for my first role in medical devices, health data, healthcare consulting or AI in healthcare.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>PubMed PICO Extractor <span class="badge">AI · public</span></h3>
+      <div class="meta">2026 · Python, local LLM (Llama 3.2 3B via Ollama), PubMed E-utilities · <a href="https://github.com/davrodrigues11/pubmed_pico_extractor" target="_blank" rel="noopener">Code on GitHub</a></div>
+      <p>A pipeline that retrieves PubMed abstracts and uses an LLM with an enforced JSON schema to extract structured clinical information in the PICO format (population, intervention, comparison, outcome), plus study type, sample size and main result. The focus is the evaluation: every field of a random sample was checked by hand against the abstract.</p>
+      <div class="stats">
+        <div class="stat"><b>71% → 76%</b><span>overall accuracy (70 manual judgements)</span></div>
+        <div class="stat"><b>40% → 80%</b><span>study type, after using PubMed metadata</span></div>
+        <div class="stat"><b>6</b><span>error types documented</span></div>
+      </div>
+      <ul>
+        <li>Made the extractor hybrid: curated PubMed metadata first, the LLM as fallback, measured on the same sample.</li>
+        <li>Found that valid JSON can still be wrong: invented numbers, a sample size cut at a thousands separator, and a result over-generalised in a clinically risky way.</li>
+        <li>Showed that temperature 0 was not fully deterministic between runs, which is why changed values are always re-scored.</li>
+      </ul>
+      <div class="tags"><span>LLMs</span><span>Structured output</span><span>Evaluation</span><span>Python</span><span>Health data</span></div>
+    </div>
+
+    <div class="card">
+      <h3>IoT Medication Dispenser <span class="badge">Master's thesis</span></h3>
+      <div class="meta">2026 · FEUP · ESP32-C6 (C++), Firebase, Flutter, Node.js</div>
+      <p>A connected medication dispenser for elderly care, built from requirements gathered in interviews with two pharmacists. Four layers: device firmware with offline operation, a real-time cloud database, a mobile app and an alert server that sends push notifications.</p>
+      <ul>
+        <li>Validated with real medication in a documented test plan: 18/18 functional checks and 7/7 edge cases passed.</li>
+        <li>A watchdog flags an offline device after 25 s; hardware and cloud faults were diagnosed and documented.</li>
+      </ul>
+      <div class="tags"><span>Medical devices</span><span>IoT</span><span>Requirements</span><span>Testing &amp; validation</span></div>
+    </div>
+
+    <div class="card">
+      <h3>Knee Load in Running <span class="badge">Research</span></h3>
+      <div class="meta">2025–2026 · University of Ghent (Erasmus) · OpenSim, OpenCap, MATLAB, Python</div>
+      <p>At the Sports Science Laboratory, with a project partner, I compared marker-based (OpenSim) and video-based (OpenCap) motion analysis of running, with 4 participants at 5 speeds; my report focused on the knee. I processed and compared the data in MATLAB and Python, automated parts of the processing and excluded invalid trials.</p>
+      <div class="tags"><span>Biomechanics</span><span>Motion analysis</span><span>Data processing</span></div>
+    </div>
+
+    <div class="card">
+      <h3>Biomedical literature assistant (RAG) <span class="badge">in progress</span></h3>
+      <div class="meta">2026 · Python</div>
+      <p>Next project: a retrieval-augmented assistant that answers questions about biomedical papers with citations, first built without frameworks and then evaluated. A first minimal version is working locally.</p>
+      <div class="tags"><span>RAG</span><span>Embeddings</span><span>Evaluation</span></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience &amp; education</h2>
+    <div class="timeline">
+      <div class="row"><div class="when">2024 – 2026</div><div><b>Master in Bioengineering</b>, FEUP, University of Porto<br><span class="meta">Thesis: IoT-Enabled Smart Medication System for Elderly Care</span></div></div>
+      <div class="row"><div class="when">Sep 2025 – Jan 2026</div><div><b>Erasmus research internship</b>, University of Ghent<br><span class="meta">Knee load in running, Sports Science Laboratory</span></div></div>
+      <div class="row"><div class="when">Feb – Jul 2024</div><div><b>Curricular internship</b>, Glintt Global<br><span class="meta">Strategy team of the hospital area: concept of a diabetes monitoring platform, with a hospital visit</span></div></div>
+      <div class="row"><div class="when">2021 – 2024</div><div><b>Bachelor of Bioengineering</b>, FEUP, University of Porto<br><span class="meta">Algorithms and Data Structures, Biomedical Instrumentation, Signals and Electronics, Biomedical Image Analysis</span></div></div>
+      <div class="row"><div class="when">2026</div><div><b>AI in Healthcare</b>, Royal College of Surgeons in Ireland (RCSI)<br><span class="meta">Course on AI from diagnosis support to clinical data, and its challenges: data quality, bias, privacy and regulation</span></div></div>
+    </div>
+  </section>
+
+  <section id="learning">
+    <h2>AI learning path</h2>
+    <p>A self-directed, roughly 14-week plan: learn a topic, then build with it straight away.</p>
+    <ul class="path">
+      <li class="done"><b>Foundations</b>: how LLMs work (tokens, temperature, prompting, structured output, embeddings), with a local model</li>
+      <li class="done"><b>Project 1</b>: PubMed PICO Extractor, published with a full evaluation</li>
+      <li class="now"><b>Retrieval-augmented generation</b>: chunking, embeddings, vector search; biomedical literature assistant</li>
+      <li class="next"><b>Agents</b>: tool use, LangGraph, MCP</li>
+      <li class="next"><b>Production</b>: FastAPI, Docker, AWS deployment</li>
+      <li class="next"><b>Fine-tuning</b> with LoRA, and the AWS Certified AI Practitioner exam</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to roles in medical devices, health data, healthcare consulting and AI in healthcare, in the Porto area or with travel.<br>
+    <a href="mailto:david.o.rodrigues11@gmail.com">david.o.rodrigues11@gmail.com</a> · <a href="https://www.linkedin.com/in/david-rodrigues-6860b5296" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/davrodrigues11" target="_blank" rel="noopener">GitHub</a></p>
+  </section>
+</main>
+<footer><div class="wrap">Portuguese (native) · English (advanced) · Last updated December 2026</div></footer>
+</body>
+</html>
